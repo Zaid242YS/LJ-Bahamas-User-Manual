@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balanced Path - User Manual</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #3b82f6;
+            --text: #1e293b;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: var(--card-bg);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-top: 2.5rem;
+            font-size: 1.8rem;
+        }
+
+        h3 {
+            color: var(--secondary);
+            margin-top: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        ul, ol {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        strong {
+            color: var(--primary);
+        }
+
+        code {
+            background: #f1f5f9;
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+            font-size: 0.9em;
+            color: #ef4444;
+        }
+
+        .note {
+            background-color: #eff6ff;
+            border-left: 4px solid var(--secondary);
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 0;
+                border-radius: 0;
+                padding: 1.5rem;
+            }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Balanced Path - User Manual</h1>
+
+    <section>
+        <h2>1. Introduction</h2>
+        <p>Welcome to <strong>Balanced Path</strong>, a premium investment platform designed to help you manage your financial journey with elegance and ease. This application allows users to simulate an investment environment where they can deposit funds, create investment projects (both Conventional and Shariah-compliant), invest in opportunities, and track their portfolio performance.</p>
+    </section>
+
+    <section>
+        <h2>2. Getting Started</h2>
+        <h3>Navigation</h3>
+        <p>The application features a persistent navigation bar at the top of the screen. You can access the following sections at any time:</p>
+        <ul>
+            <li><strong>Dashboard</strong>: Your main overview.</li>
+            <li><strong>Portfolio</strong>: A detailed look at your active investments.</li>
+            <li><strong>Projects</strong>: The marketplace of available investment opportunities.</li>
+            <li><strong>Activity</strong>: A full history of your transactions.</li>
+            <li><strong>Deposit +</strong>: A quick action button to add funds to your account.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>3. Dashboard Overview</h2>
+        <p>The Dashboard is your command center. It provides a real-time snapshot of your financial health.</p>
+
+        <h3>Key Statistics</h3>
+        <ul>
+            <li><strong>Available Balance</strong>: The amount of cash currently held in your account, ready for investment.</li>
+            <li><strong>Total Invested</strong>: The cumulative amount you have actively invested across all projects.</li>
+            <li><strong>Expected Returns</strong>: The calculated potential profit based on the return rates of your active investments.</li>
+            <li><strong>Active Projects</strong>: The total number of projects currently listed on the platform.</li>
+        </ul>
+
+        <h3>Recent Activity</h3>
+        <p>The bottom section of the dashboard displays your 5 most recent transactions, allowing you to quickly verify your latest deposits or investments.</p>
+    </section>
+
+    <section>
+        <h2>4. Managing Funds</h2>
+        <h3>Depositing Funds</h3>
+        <p>Before you can invest, you need capital.</p>
+        <ol>
+            <li>Click the <strong>Deposit +</strong> button in the top navigation bar.</li>
+            <li>Enter the amount you wish to deposit (Minimum: $100).</li>
+            <li>Click <strong>Confirm Deposit</strong>.</li>
+            <li>Your <em>Available Balance</em> will update immediately.</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>5. Projects & Marketplace</h2>
+        <p>The <strong>Projects</strong> page is where investment opportunities are listed.</p>
+
+        <h3>Viewing Projects</h3>
+        <p>Projects are displayed as cards containing vital information:</p>
+        <ul>
+            <li><strong>Type</strong>: Conventional or Shariah Compliant.</li>
+            <li><strong>Return %</strong>: The expected percentage return on investment.</li>
+            <li><strong>Min</strong>: The minimum amount required to invest.</li>
+            <li><strong>Term</strong>: The duration of the investment in months.</li>
+            <li><strong>Progress Bar</strong>: Shows how much of the funding goal has been raised.</li>
+        </ul>
+
+        <h3>Filtering</h3>
+        <p>Use the filter chips at the top of the Projects page to sort the view:</p>
+        <ul>
+            <li><strong>View All</strong>: Shows every active project.</li>
+            <li><strong>Conventional</strong>: Filters for standard business investments.</li>
+            <li><strong>Shariah Compliant</strong>: Filters for ethical/compliant investments (marked in green).</li>
+        </ul>
+
+        <h3>Creating a Project</h3>
+        <p>You can simulate being a project owner by creating your own opportunities:</p>
+        <ol>
+            <li>Click the <strong>Create Project</strong> button on the Projects page.</li>
+            <li><strong>Title</strong>: Give your project a name (e.g., "Green Energy Plant").</li>
+            <li><strong>Type & Category</strong>: Select the compliance type and industry sector.</li>
+            <li><strong>Financials</strong>: Set the funding Goal, Minimum investment amount, Return percentage, and Term duration.</li>
+            <li><strong>Icon</strong>: Add a personalized emoji icon.</li>
+            <li>Click <strong>Create Project</strong>. It will immediately appear in the marketplace.</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>6. Investing</h2>
+        <p>Once you have funds and have found a project you like:</p>
+        <ol>
+            <li>Click the <strong>Invest Now</strong> button on any project card.</li>
+            <li>Review the investment details (Minimum amount, Return rate).</li>
+            <li>Enter the amount you wish to invest (Must be at least the minimum required and not exceed your balance).</li>
+            <li>Click <strong>Confirm Investment</strong>.</li>
+            <li>Funds will be deducted from your balance and added to the project's raised total.</li>
+        </ol>
+        <div class="note">
+            <strong>Note:</strong> You can remove a project from the list by clicking the <strong>Remove</strong> button on the project card.
+        </div>
+    </section>
+
+    <section>
+        <h2>7. Portfolio Tracking</h2>
+        <p>The <strong>Portfolio</strong> page tracks where your money is working.</p>
+        <ul>
+            <li>Each card represents an active investment.</li>
+            <li><strong>Invested</strong>: How much principal you put in.</li>
+            <li><strong>Return</strong>: The interest rate.</li>
+            <li><strong>Projected</strong>: The total value (Principal + Interest) expected at the end of the term.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>8. Settings & Data Management</h2>
+        <p>A floating settings gear icon (⚙️) is located at the bottom right of the screen.</p>
+
+        <h3>Export JSON</h3>
+        <ul>
+            <li>Click <strong>Export JSON</strong> to download a backup of your current session. This file contains all your projects, transaction history, and balance.</li>
+        </ul>
+
+        <h3>Clear Data</h3>
+        <ul>
+            <li>Click <strong>Clear Data</strong> to wipe the application clean. This resets your balance to $0 and removes all projects and history. <strong>Warning: This action cannot be undone.</strong></li>
+        </ul>
+
+        <h3>Data Persistence</h3>
+        <ul>
+            <li>The application uses your browser's local storage. If you refresh the page or close the browser, your data (balance, projects, investments) will be saved automatically and restored when you return.</li>
+        </ul>
+    </section>
+
+</div>
+
+</body>
+</html>
